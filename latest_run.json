@@ -1,10 +1,10 @@
 {
-  "events_path": "runs/46538274321-1/events.json",
-  "finished_at": "2026-12-01T07:40:54.784476+08:00",
-  "record_path": "runs/46538274321-1/status.json",
-  "run_url": "https://github.com/geniusgrok/uquant-cli/actions/runs/46538274321",
+  "events_path": "runs/46821000599-1/events.json",
+  "finished_at": "2026-12-02T13:59:58.499328+08:00",
+  "record_path": "runs/46821000599-1/status.json",
+  "run_url": "https://github.com/geniusgrok/uquant-cli/actions/runs/46821000599",
   "source_sha": "834a441e85ff5fbce9199023a7b63bd257c6794f",
-  "started_at": "2026-12-01T07:37:52.768482+08:00",
+  "started_at": "2026-12-02T13:58:23.319869+08:00",
   "status": "COMPLETE",
-  "target_date": "2026-11-25"
+  "target_date": "2026-11-26"
 }

@@ -2,6 +2,7 @@
   "calendar_source": "akshare/Sina",
   "calendar_target_date": "2026-12-02",
   "checked_at": "2026-12-02T16:12:51.202577+08:00",
+  "decision_digest": "2dc0b27736248f9eb6742d800cf661f8d5b8044a16c59b83306ef785964686ec",
   "previous_session": "2026-11-27",
   "requested_date": "2026-12-02",
   "run_url": "https://github.com/geniusgrok/uquant-cli/actions/runs/46839179835",
@@ -9,6 +10,6 @@
   "selection_reason": "优先补做缺失的最早交易日",
   "source_sha": "834a441e85ff5fbce9199023a7b63bd257c6794f",
   "started_at": "2026-12-02T16:12:44.292804+08:00",
-  "status": "STARTED",
+  "status": "COMPLETE",
   "target_date": "2026-11-30"
 }

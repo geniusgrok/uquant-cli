@@ -1,100 +1,100 @@
 {
-  "base_snapshot": "raw-2026-11-30-cd9d15880440",
+  "base_snapshot": "raw-2026-12-01-f98a87c2fb20",
   "failures": {},
-  "fetched_at": "2026-12-03T18:27:35.342555+08:00",
+  "fetched_at": "2026-12-03T20:00:03.715094+08:00",
   "provider": "baostock",
   "quotes": {
     "sh603986": {
       "adjustment": "raw",
-      "change_pct": 1.4891036098213961,
-      "close": 242.63,
-      "date": "2026-12-01",
+      "change_pct": 1.3683386225940675,
+      "close": 245.95,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sh688072": {
       "adjustment": "raw",
-      "change_pct": -3.069306930693072,
-      "close": 587.4,
-      "date": "2026-12-01",
+      "change_pct": 0.9482465100442816,
+      "close": 592.97,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sh688120": {
       "adjustment": "raw",
-      "change_pct": -7.484536082474225,
-      "close": 224.35,
-      "date": "2026-12-01",
+      "change_pct": 2.0726543347448168,
+      "close": 229.0,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sh688256": {
       "adjustment": "raw",
-      "change_pct": -6.793945798653256,
-      "close": 1067.2,
-      "date": "2026-12-01",
+      "change_pct": 2.1364317841079394,
+      "close": 1090.0,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sh688300": {
       "adjustment": "raw",
-      "change_pct": -3.6285902214426735,
-      "close": 87.91,
-      "date": "2026-12-01",
+      "change_pct": 3.378455238311906,
+      "close": 90.88,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sh688361": {
       "adjustment": "raw",
-      "change_pct": -3.430133951749692,
-      "close": 279.0,
-      "date": "2026-12-01",
+      "change_pct": 5.146953405017918,
+      "close": 293.36,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sh688498": {
       "adjustment": "raw",
-      "change_pct": -0.4754901960784319,
-      "close": 812.12,
-      "date": "2026-12-01",
+      "change_pct": -0.30906762547406874,
+      "close": 809.61,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sz002384": {
       "adjustment": "raw",
-      "change_pct": 0.5014245014244967,
-      "close": 88.19,
-      "date": "2026-12-01",
+      "change_pct": 1.009184714820277,
+      "close": 89.08,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sz002409": {
       "adjustment": "raw",
-      "change_pct": 1.7583664208735028,
-      "close": 89.7,
-      "date": "2026-12-01",
+      "change_pct": 3.7904124860646426,
+      "close": 93.1,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sz300054": {
       "adjustment": "raw",
-      "change_pct": -2.7994011976047783,
-      "close": 64.93,
-      "date": "2026-12-01",
+      "change_pct": 2.433389804404751,
+      "close": 66.51,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sz300308": {
       "adjustment": "raw",
-      "change_pct": -7.023807286871242,
-      "close": 494.81,
-      "date": "2026-12-01",
+      "change_pct": -0.04041955498069738,
+      "close": 494.61,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sz300394": {
       "adjustment": "raw",
-      "change_pct": -6.284069333006692,
-      "close": 153.01,
-      "date": "2026-12-01",
+      "change_pct": 1.758055029083061,
+      "close": 155.7,
+      "date": "2026-12-02",
       "provider": "baostock"
     },
     "sz300502": {
       "adjustment": "raw",
-      "change_pct": -8.103161397670554,
-      "close": 220.92,
-      "date": "2026-12-01",
+      "change_pct": 0.47981169654174316,
+      "close": 221.98,
+      "date": "2026-12-02",
       "provider": "baostock"
     }
   },
-  "snapshot": "raw-2026-12-01-f98a87c2fb20"
+  "snapshot": "raw-2026-12-02-2b2f1de7b96f"
 }

@@ -1,0 +1,34 @@
+{
+  "source_sha": "834a441e85ff5fbce9199023a7b63bd257c6794f",
+  "runner_sha": "995f53fa913ffccb81d09e2c041ed32ea56053a8",
+  "events": [
+    {
+      "stage": "LOCKED_INSTALL",
+      "started_at": "2026-12-08T07:59:14.641921+08:00",
+      "finished_at": "2026-12-08T07:59:15.958889+08:00",
+      "exit_code": 0,
+      "error_type": null
+    },
+    {
+      "stage": "LOCKED_INSTALL",
+      "started_at": "2026-12-08T07:59:15.958915+08:00",
+      "finished_at": "2026-12-08T07:59:17.375938+08:00",
+      "exit_code": 0,
+      "error_type": null
+    },
+    {
+      "stage": "MARKET_ADAPTER_INSTALL",
+      "started_at": "2026-12-08T07:59:17.376018+08:00",
+      "finished_at": "2026-12-08T07:59:18.843480+08:00",
+      "exit_code": 0,
+      "error_type": null
+    },
+    {
+      "stage": "DAILY_SCAN",
+      "started_at": "2026-12-08T07:59:18.843606+08:00",
+      "finished_at": "2026-12-08T07:59:22.319325+08:00",
+      "exit_code": 0,
+      "error_type": null
+    }
+  ]
+}

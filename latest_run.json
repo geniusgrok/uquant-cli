@@ -1,10 +1,25 @@
 {
-  "events_path": "runs/47407840928-1/events.json",
-  "finished_at": "2026-12-05T03:24:05.267724+08:00",
-  "record_path": "runs/47407840928-1/status.json",
-  "run_url": "https://github.com/geniusgrok/uquant-cli/actions/runs/47407840928",
+  "actual_market_date": null,
+  "calendar_source": "akshare/Sina",
+  "checked_at": "2026-12-08T06:00:28.177182+08:00",
+  "events_path": "runs/47929154109-1/events.json",
+  "failure": {
+    "public_location": "market.py:358",
+    "reason": "MARKET_INPUT_UNAVAILABLE",
+    "reason_code": "NETWORK_UNAVAILABLE",
+    "stage": "MARKET_DATA",
+    "type": "LiveInputError"
+  },
+  "failure_summary": "1项行情未通过校验（网络连接失败1项）；未使用旧数据替代。",
+  "finished_at": "2026-12-08T06:07:36.921591+08:00",
+  "previous_session": "2026-12-04",
+  "record_path": "runs/47929154109-1/status.json",
+  "requested_date": "2026-12-08",
+  "run_url": "https://github.com/geniusgrok/uquant-cli/actions/runs/47929154109",
+  "runner_sha": "8d1501534cdba07cf610158a39d773fb9e4a49be",
+  "selection_reason": "15:30前使用前一交易日收盘数据",
   "source_sha": "834a441e85ff5fbce9199023a7b63bd257c6794f",
-  "started_at": "2026-12-05T03:23:58.100036+08:00",
-  "status": "REUSED",
-  "target_date": "2026-12-04"
+  "started_at": "2026-12-08T06:00:22.579627+08:00",
+  "status": "FAILED",
+  "target_date": "2026-12-07"
 }

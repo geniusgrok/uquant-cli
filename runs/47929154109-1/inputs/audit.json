@@ -1,0 +1,35 @@
+{
+  "failures": {
+    "snapshot": {
+      "category": "network",
+      "end": "2026-12-07",
+      "operation": "index_daily",
+      "provider": "tencent",
+      "reason_code": "NETWORK_UNAVAILABLE",
+      "start": "2026-12-04",
+      "symbol": "sh000682",
+      "type": "HTTPError"
+    }
+  },
+  "provider": "baostock",
+  "recovery_attempts": [
+    {
+      "attempt": 1,
+      "failures": {
+        "snapshot": {
+          "category": "network",
+          "end": "2026-12-07",
+          "operation": "index_daily",
+          "provider": "tencent",
+          "reason_code": "NETWORK_UNAVAILABLE",
+          "start": "2026-12-04",
+          "symbol": "sh000682",
+          "type": "HTTPError"
+        }
+      },
+      "provider": "baostock",
+      "target_date": "2026-12-07"
+    }
+  ],
+  "target_date": "2026-12-07"
+}

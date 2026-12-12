@@ -1,6 +1,7 @@
 {
   "calendar_source": "akshare/Sina",
   "checked_at": "2026-12-12T09:43:46.965993+08:00",
+  "decision_digest": "a8df0f29a6a0a8ae945fe4cb8c50960445b490e74151b7889d4ce4bb00c203f3",
   "previous_session": "2026-12-10",
   "requested_date": "2026-12-12",
   "run_url": "https://github.com/geniusgrok/uquant-cli/actions/runs/48914655407",
@@ -8,6 +9,6 @@
   "selection_reason": "非交易日使用最近一个已完成交易日",
   "source_sha": "834a441e85ff5fbce9199023a7b63bd257c6794f",
   "started_at": "2026-12-12T09:43:41.134694+08:00",
-  "status": "STARTED",
+  "status": "COMPLETE",
   "target_date": "2026-12-11"
 }
